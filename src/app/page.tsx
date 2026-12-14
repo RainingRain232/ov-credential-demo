@@ -351,7 +351,7 @@ Zal ik kijken of u korting kunt krijgen?`,
             🚌
           </div>
           <div>
-            <h1 className="text-sm font-bold text-slate-100 tracking-tight">OV Credential Portaal</h1>
+            <h1 className="text-sm font-bold text-slate-100 tracking-tight">DITLAB persoonlijke assistent</h1>
             <p className="text-[10px] text-slate-500">Beschermd door real-time guardrails</p>
           </div>
         </div>
