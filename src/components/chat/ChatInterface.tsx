@@ -225,7 +225,7 @@ export default function ChatInterface({ messages, onSend, isLoading, flowStep, c
             <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-500/20 to-indigo-500/20 border border-blue-500/20 flex items-center justify-center mb-4">
               <span className="text-3xl">🎫</span>
             </div>
-            <h3 className="text-slate-200 font-semibold mb-1">Welkom bij OV Credential Portaal</h3>
+            <h3 className="text-slate-200 font-semibold mb-1">Welkom bij de DITLAB persoonlijke assistent</h3>
             <p className="text-slate-400 text-sm mb-6 max-w-xs leading-relaxed">
               Om u zo goed mogelijk te helpen: welke manier van communiceren heeft uw voorkeur?
             </p>
@@ -259,7 +259,7 @@ export default function ChatInterface({ messages, onSend, isLoading, flowStep, c
               <Avatar large />
             </div>
             <h3 className="text-slate-200 font-semibold mb-1">
-              {communicationStyle === 'inburgering' ? 'Korting op de bus en trein' : 'OV Credential Portaal'}
+              {communicationStyle === 'inburgering' ? 'Korting op de bus en trein' : 'DITLAB persoonlijke assistent'}
             </h3>
             <p className="text-slate-500 text-sm mb-6 max-w-xs leading-relaxed">
               {communicationStyle === 'professional' && 'Jeugd-OV (<18) of Studenten-OV (18+). Vereisten: EU-burgerschap + onderwijsinschrijving.'}
